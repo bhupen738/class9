@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #141e30, #243b55);
+        color:white;
+    }
+
+    header{
+        text-align:center;
+        padding:25px;
+        background: rgba(0,0,0,0.4);
+    }
+
+    nav{
+        text-align:center;
+        background:black;
+        padding:15px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:15px;
+        padding:8px 15px;
+        border-radius:6px;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        background:#ffcc00;
+        color:black;
+    }
+
+    .form-container{
+        width:50%;
+        margin:40px auto;
+        background: rgba(255,255,255,0.1);
+        padding:25px;
+        border-radius:12px;
+        box-shadow:0 0 15px rgba(0,0,0,0.5);
+    }
+
+    h1{
+        text-align:center;
+        margin-bottom:20px;
+    }
+
+    label{
+        display:block;
+        margin-top:10px;
+        font-weight:bold;
+    }
+
+    input, select, textarea{
+        width:100%;
+        padding:10px;
+        margin-top:5px;
+        border:none;
+        border-radius:6px;
+    }
+
+    textarea{
+        resize:none;
+        height:80px;
+    }
+
+    .gender{
+        margin-top:10px;
+    }
+
+    button{
+        margin-top:15px;
+        width:100%;
+        padding:10px;
+        background:#ffcc00;
+        border:none;
+        font-size:16px;
+        font-weight:bold;
+        cursor:pointer;
+        border-radius:6px;
+        transition:0.3s;
+    }
+
+    button:hover{
+        background:#fff;
+        color:black;
+    }
+
+    footer{
+        text-align:center;
+        padding:15px;
+        background:black;
+        margin-top:30px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📞 Contact Us</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="form-container">
+
+    <form action="#">
+        
+        <label>First Name</label>
+        <input type="text" placeholder="Enter first name">
+
+        <label>Last Name</label>
+        <input type="text" placeholder="Enter last name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Address</label>
+        <textarea placeholder="Enter your address"></textarea>
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Country</label>
+        <select>
+            <option>Nepal</option>
+            <option>India</option>
+            <option>Bhutan</option>
+            <option>France</option>
+        </select>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 Class 9 Website | Contact Page</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 9 Gallery</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #232526, #414345);
+        color:white;
+    }
+
+    header{
+        text-align:center;
+        padding:25px;
+        background: rgba(0,0,0,0.5);
+    }
+
+    nav{
+        text-align:center;
+        background:black;
+        padding:15px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:15px;
+        padding:8px 15px;
+        border-radius:6px;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        background:#ffcc00;
+        color:black;
+    }
+
+    h1{
+        text-align:center;
+        margin-top:20px;
+    }
+
+    p{
+        text-align:center;
+        color:#ddd;
+    }
+
+    .gallery{
+        display:grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap:20px;
+        padding:30px;
+    }
+
+    .gallery img{
+        width:100%;
+        height:300px;
+        object-fit:cover;
+        border-radius:12px;
+        box-shadow:0 0 10px rgba(0,0,0,0.6);
+        transition:0.3s;
+    }
+
+    .gallery img:hover{
+        transform:scale(1.05);
+    }
+
+    footer{
+        text-align:center;
+        padding:15px;
+        background:black;
+        margin-top:20px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📸 Class 9 Gallery</h1>
+    <p>Sweet memories of Class 9 (2083 Batch)</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="gallery">
+
+    <img src="Bhupendra.JPG" alt="Student Photo">
+    <img src="2.JPG" alt="Class Memory">
+    <img src="3.JPG" alt="Class Event">
+    <img src="4.JPG" alt="Friends">
+    <img src="5.JPG" alt="School Life">
+    <img src="6.JPG" alt="Group Photo">
+
+</div>
+
+<footer>
+    <p>© 2026 Class 9 Gallery | Memories Never Fade ❤️</p>
+</footer>
+
+</body>
+</html>
